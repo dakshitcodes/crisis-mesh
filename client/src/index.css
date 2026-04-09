@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Colors */
+  --bg-main: #06070a;
+  --bg-card: rgba(22, 23, 30, 0.6);
+  --bg-card-hover: rgba(30, 31, 40, 0.8);
+  
+  --text-primary: #f5f6f8;
+  --text-secondary: #a1a5b7;
+  
+  --border: rgba(255, 255, 255, 0.08);
+  --border-light: rgba(255, 255, 255, 0.15);
+  
+  /* Emergency Accents */
+  --crisis-red: #f8312f;
+  --crisis-red-glow: rgba(248, 49, 47, 0.2);
+  --crisis-red-hover: #ff4a48;
+
+  --warning-amber: #ffae00;
+  --warning-amber-glow: rgba(255, 174, 0, 0.2);
+
+  --medic-blue: #00d1ff;
+  --medic-blue-glow: rgba(0, 209, 255, 0.2);
+
+  --safe-green: #00d56c;
+  --safe-green-glow: rgba(0, 213, 108, 0.2);
+
+  /* Fonts */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Utilities */
+  --shadow-glow: 0 0 20px rgba(0,0,0,0.5);
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  margin: 0;
+  /* Add a subtle radial gradient for depth */
+  background-image: radial-gradient(circle at 50% 0%, rgba(26, 29, 40, 0.8) 0%, transparent 60%);
+}
+
+#root {
+  max-width: 480px; /* Mobile App Viewport */
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  background-color: transparent;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Glassmorphism Utilities */
+.glass {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+p {
+  color: var(--text-secondary);
+}
+
+/* Base button resets */
+button {
+  font-family: var(--font-sans);
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom Scrollbar for desktop preview */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
